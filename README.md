@@ -67,7 +67,7 @@ flowchart LR
 **You need:** [Docker Desktop](https://www.docker.com/products/docker-desktop/) and an [Anthropic API key](https://console.anthropic.com/).
 
 ```bash
-git clone https://github.com/<your-username>/rag-docker-stack.git
+git clone https://github.com/mohanalakshmy/rag-docker-stack.git
 cd rag-docker-stack
 cp .env.example .env          # then open .env and paste your ANTHROPIC_API_KEY
 docker compose up --build     # the one command
