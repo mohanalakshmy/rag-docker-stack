@@ -1,0 +1,17 @@
+# Retrieval study grid: every combination below is indexed and evaluated.
+chunk_sizes: [256, 512, 1024]       # words per chunk
+chunk_overlap_ratio: 0.125          # overlap = size * ratio
+embed_models:                       # all served locally by Ollama
+  - all-minilm                      # 384-dim, ~23M params, fastest
+  - nomic-embed-text                # 768-dim, ~137M params
+  - mxbai-embed-large               # 1024-dim, ~335M params
+search_modes: [dense, hybrid]
+top_k: 5
+eval_file: experiments/qa_eval.jsonl
+out_dir: experiments/results
+
+# Cost model. Embeddings run locally (free). The generation cost is what changes with chunk size,
+# because bigger chunks mean more context tokens sent to Claude for every question.
+# Check current prices at https://www.anthropic.com/pricing and update these numbers before reporting.
+claude_input_usd_per_mtok: 3.00
+tokens_per_word: 1.3

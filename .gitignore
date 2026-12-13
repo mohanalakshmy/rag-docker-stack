@@ -1,0 +1,21 @@
+# Secrets: never commit these
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Data and model caches (large, rebuilt by Docker)
+data/
+qdrant_storage/
+ollama_models/
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store

@@ -1,0 +1,19 @@
+{"question": "How do I declare a path parameter with a type like int?", "relevant": ["tutorial/path-params.md"]}
+{"question": "How can I make a query parameter optional with a default value?", "relevant": ["tutorial/query-params.md"]}
+{"question": "How do I send a JSON request body using a Pydantic model?", "relevant": ["tutorial/body.md"]}
+{"question": "What command runs the development server for my first app?", "relevant": ["tutorial/first-steps.md"]}
+{"question": "What is dependency injection in FastAPI and how do I use Depends?", "relevant": ["tutorial/dependencies/index.md"]}
+{"question": "How do I issue and verify JWT tokens with OAuth2 password flow?", "relevant": ["tutorial/security/oauth2-jwt.md"]}
+{"question": "How do I allow requests from a frontend on another origin?", "relevant": ["tutorial/cors.md"]}
+{"question": "How can I run a task such as sending an email after returning a response?", "relevant": ["tutorial/background-tasks.md"]}
+{"question": "How do I accept an uploaded file with UploadFile?", "relevant": ["tutorial/request-files.md"]}
+{"question": "How do I return a 404 error with HTTPException?", "relevant": ["tutorial/handling-errors.md"]}
+{"question": "How do I add middleware that measures processing time for each request?", "relevant": ["tutorial/middleware.md"]}
+{"question": "How do I create a WebSocket endpoint?", "relevant": ["advanced/websockets.md"]}
+{"question": "How do I write tests for my app with TestClient?", "relevant": ["tutorial/testing.md"]}
+{"question": "How do I build a Docker image for a FastAPI application?", "relevant": ["deployment/docker.md"]}
+{"question": "How do I connect to a SQL database with SQLModel?", "relevant": ["tutorial/sql-databases.md"]}
+{"question": "How do I filter output data so the password is not returned?", "relevant": ["tutorial/response-model.md"]}
+{"question": "How do I serve static files like images and CSS?", "relevant": ["tutorial/static-files.md"]}
+{"question": "How do I split a large app into multiple files with APIRouter?", "relevant": ["tutorial/bigger-applications.md"]}
+{"question": "How do I set the status code 201 for a create endpoint?", "relevant": ["tutorial/response-status-code.md"]}
